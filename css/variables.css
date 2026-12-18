@@ -1,0 +1,26 @@
+@font-face {
+  font-family: Inter;
+  src: url(../assets/inter-latin-wght-normal.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url(../assets/inter-latin-ext-wght-normal.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0100-024F;
+}
+:root {
+  --blue: #2563eb;
+  --dark: #1d4ed8;
+  --green: #10b981;
+  --bg: #f8fafc;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --warn: #f59e0b;
+  --error: #ef4444;
+  --light: #eff6ff;
+  --line: 1px solid var(--border);
+}

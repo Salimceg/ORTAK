@@ -1,0 +1,692 @@
+[
+  {
+    "id": "p0",
+    "name": "Emre Koral",
+    "city": "Gazimağusa",
+    "areas": [
+      "Gazimağusa",
+      "Lefkoşa"
+    ],
+    "cat": "categories1",
+    "years": 4,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": true,
+    "price": 350,
+    "pic": 0,
+    "about": "Gazimağusa ve çevresinde tamirat ve tadilat alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p0"
+  },
+  {
+    "id": "p1",
+    "name": "Selin Akın",
+    "city": "Lefkoşa",
+    "areas": [
+      "Lefkoşa",
+      "Girne"
+    ],
+    "cat": "categories0",
+    "years": 5,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": true,
+    "price": 450,
+    "pic": 1,
+    "about": "Lefkoşa ve çevresinde ev ve yaşam alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p1"
+  },
+  {
+    "id": "p2",
+    "name": "Cem Soyer",
+    "city": "Girne",
+    "areas": [
+      "Girne",
+      "İskele"
+    ],
+    "cat": "categories2",
+    "years": 6,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 600,
+    "pic": 3,
+    "about": "Girne ve çevresinde nakliye ve taşımacılık alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p2"
+  },
+  {
+    "id": "p3",
+    "name": "Arda Günay",
+    "city": "İskele",
+    "areas": [
+      "İskele",
+      "Güzelyurt"
+    ],
+    "cat": "categories3",
+    "years": 7,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": false,
+    "price": 750,
+    "pic": 6,
+    "about": "İskele ve çevresinde bahçe ve dış mekan alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p3"
+  },
+  {
+    "id": "p4",
+    "name": "İpek Özden",
+    "city": "Güzelyurt",
+    "areas": [
+      "Güzelyurt",
+      "Lefke"
+    ],
+    "cat": "categories4",
+    "years": 8,
+    "lang": "TR, EN",
+    "available": false,
+    "urgent": false,
+    "verified": true,
+    "price": 850,
+    "pic": 7,
+    "about": "Güzelyurt ve çevresinde eğitim alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p4"
+  },
+  {
+    "id": "p5",
+    "name": "Deniz Yalın",
+    "city": "Lefke",
+    "areas": [
+      "Lefke",
+      "Gazimağusa"
+    ],
+    "cat": "categories5",
+    "years": 9,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 1000,
+    "pic": 5,
+    "about": "Lefke ve çevresinde dijital hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p5"
+  },
+  {
+    "id": "p6",
+    "name": "Kaan Koral",
+    "city": "Gazimağusa",
+    "areas": [
+      "Gazimağusa",
+      "Lefkoşa"
+    ],
+    "cat": "categories6",
+    "years": 10,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": true,
+    "price": 1150,
+    "pic": 8,
+    "about": "Gazimağusa ve çevresinde araç hizmetleri alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p6"
+  },
+  {
+    "id": "p7",
+    "name": "Ece Akın",
+    "city": "Lefkoşa",
+    "areas": [
+      "Lefkoşa",
+      "Girne"
+    ],
+    "cat": "categories7",
+    "years": 11,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": false,
+    "price": 1300,
+    "pic": 9,
+    "about": "Lefkoşa ve çevresinde etkinlik ve organizasyon alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p7"
+  },
+  {
+    "id": "p8",
+    "name": "Sarp Soyer",
+    "city": "Girne",
+    "areas": [
+      "Girne",
+      "İskele"
+    ],
+    "cat": "categories8",
+    "years": 12,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 1400,
+    "pic": 10,
+    "about": "Girne ve çevresinde günlük ve ek hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p8"
+  },
+  {
+    "id": "p9",
+    "name": "Ali Günay",
+    "city": "Güzelyurt",
+    "areas": [
+      "Güzelyurt",
+      "Lefke",
+      "Gazimağusa"
+    ],
+    "cat": "categories1",
+    "years": 13,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": true,
+    "price": 1550,
+    "pic": 0,
+    "about": "Güzelyurt ve çevresinde tamirat ve tadilat alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p9"
+  },
+  {
+    "id": "p10",
+    "name": "Derya Özden",
+    "city": "Lefke",
+    "areas": [
+      "Lefke",
+      "Gazimağusa",
+      "Lefkoşa"
+    ],
+    "cat": "categories0",
+    "years": 14,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 400,
+    "pic": 1,
+    "about": "Lefke ve çevresinde ev ve yaşam alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p10"
+  },
+  {
+    "id": "p11",
+    "name": "Can Yalın",
+    "city": "Gazimağusa",
+    "areas": [
+      "Gazimağusa",
+      "Lefkoşa",
+      "Girne"
+    ],
+    "cat": "categories2",
+    "years": 15,
+    "lang": "TR",
+    "available": false,
+    "urgent": true,
+    "verified": false,
+    "price": 550,
+    "pic": 3,
+    "about": "Gazimağusa ve çevresinde nakliye ve taşımacılık alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p11"
+  },
+  {
+    "id": "p12",
+    "name": "Ozan Koral",
+    "city": "Lefkoşa",
+    "areas": [
+      "Lefkoşa",
+      "Girne"
+    ],
+    "cat": "categories3",
+    "years": 16,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 650,
+    "pic": 6,
+    "about": "Lefkoşa ve çevresinde bahçe ve dış mekan alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p12"
+  },
+  {
+    "id": "p13",
+    "name": "Burcu Akın",
+    "city": "Girne",
+    "areas": [
+      "Girne",
+      "İskele"
+    ],
+    "cat": "categories4",
+    "years": 4,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 800,
+    "pic": 7,
+    "about": "Girne ve çevresinde eğitim alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p13"
+  },
+  {
+    "id": "p14",
+    "name": "Mert Soyer",
+    "city": "İskele",
+    "areas": [
+      "İskele",
+      "Güzelyurt"
+    ],
+    "cat": "categories5",
+    "years": 5,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 950,
+    "pic": 5,
+    "about": "İskele ve çevresinde dijital hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p14"
+  },
+  {
+    "id": "p15",
+    "name": "Bora Günay",
+    "city": "Güzelyurt",
+    "areas": [
+      "Güzelyurt",
+      "Lefke"
+    ],
+    "cat": "categories6",
+    "years": 6,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": false,
+    "price": 1100,
+    "pic": 8,
+    "about": "Güzelyurt ve çevresinde araç hizmetleri alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p15"
+  },
+  {
+    "id": "p16",
+    "name": "Elif Özden",
+    "city": "Lefke",
+    "areas": [
+      "Lefke",
+      "Gazimağusa"
+    ],
+    "cat": "categories7",
+    "years": 7,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": true,
+    "price": 1200,
+    "pic": 9,
+    "about": "Lefke ve çevresinde etkinlik ve organizasyon alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p16"
+  },
+  {
+    "id": "p17",
+    "name": "Umut Yalın",
+    "city": "Gazimağusa",
+    "areas": [
+      "Gazimağusa",
+      "Lefkoşa"
+    ],
+    "cat": "categories8",
+    "years": 8,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 1350,
+    "pic": 10,
+    "about": "Gazimağusa ve çevresinde günlük ve ek hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p17"
+  },
+  {
+    "id": "p18",
+    "name": "Eren Koral",
+    "city": "Girne",
+    "areas": [
+      "Girne",
+      "İskele",
+      "Gazimağusa"
+    ],
+    "cat": "categories1",
+    "years": 9,
+    "lang": "TR, EN",
+    "available": false,
+    "urgent": true,
+    "verified": true,
+    "price": 1500,
+    "pic": 0,
+    "about": "Girne ve çevresinde tamirat ve tadilat alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p18"
+  },
+  {
+    "id": "p19",
+    "name": "Ayça Akın",
+    "city": "İskele",
+    "areas": [
+      "İskele",
+      "Güzelyurt",
+      "Lefkoşa"
+    ],
+    "cat": "categories0",
+    "years": 10,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": false,
+    "price": 350,
+    "pic": 1,
+    "about": "İskele ve çevresinde ev ve yaşam alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p19"
+  },
+  {
+    "id": "p20",
+    "name": "Tuna Soyer",
+    "city": "Güzelyurt",
+    "areas": [
+      "Güzelyurt",
+      "Lefke",
+      "Girne"
+    ],
+    "cat": "categories2",
+    "years": 11,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 450,
+    "pic": 3,
+    "about": "Güzelyurt ve çevresinde nakliye ve taşımacılık alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p20"
+  },
+  {
+    "id": "p21",
+    "name": "Aras Günay",
+    "city": "Lefke",
+    "areas": [
+      "Lefke",
+      "Gazimağusa"
+    ],
+    "cat": "categories3",
+    "years": 12,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": true,
+    "price": 600,
+    "pic": 6,
+    "about": "Lefke ve çevresinde bahçe ve dış mekan alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p21"
+  },
+  {
+    "id": "p22",
+    "name": "Melis Özden",
+    "city": "Gazimağusa",
+    "areas": [
+      "Gazimağusa",
+      "Lefkoşa"
+    ],
+    "cat": "categories4",
+    "years": 13,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 750,
+    "pic": 7,
+    "about": "Gazimağusa ve çevresinde eğitim alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p22"
+  },
+  {
+    "id": "p23",
+    "name": "Efe Yalın",
+    "city": "Lefkoşa",
+    "areas": [
+      "Lefkoşa",
+      "Girne"
+    ],
+    "cat": "categories5",
+    "years": 14,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": false,
+    "price": 900,
+    "pic": 5,
+    "about": "Lefkoşa ve çevresinde dijital hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p23"
+  },
+  {
+    "id": "p24",
+    "name": "Berk Koral",
+    "city": "Girne",
+    "areas": [
+      "Girne",
+      "İskele"
+    ],
+    "cat": "categories6",
+    "years": 15,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 1000,
+    "pic": 8,
+    "about": "Girne ve çevresinde araç hizmetleri alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p24"
+  },
+  {
+    "id": "p25",
+    "name": "Ada Akın",
+    "city": "İskele",
+    "areas": [
+      "İskele",
+      "Güzelyurt"
+    ],
+    "cat": "categories7",
+    "years": 16,
+    "lang": "TR, EN",
+    "available": false,
+    "urgent": false,
+    "verified": true,
+    "price": 1150,
+    "pic": 9,
+    "about": "İskele ve çevresinde etkinlik ve organizasyon alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p25"
+  },
+  {
+    "id": "p26",
+    "name": "Alp Soyer",
+    "city": "Güzelyurt",
+    "areas": [
+      "Güzelyurt",
+      "Lefke"
+    ],
+    "cat": "categories8",
+    "years": 4,
+    "lang": "TR",
+    "available": true,
+    "urgent": true,
+    "verified": true,
+    "price": 1300,
+    "pic": 10,
+    "about": "Güzelyurt ve çevresinde günlük ve ek hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p26"
+  },
+  {
+    "id": "p27",
+    "name": "Onur Günay",
+    "city": "Gazimağusa",
+    "areas": [
+      "Gazimağusa",
+      "Lefkoşa"
+    ],
+    "cat": "categories1",
+    "years": 5,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": false,
+    "price": 1400,
+    "pic": 0,
+    "about": "Gazimağusa ve çevresinde tamirat ve tadilat alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p27"
+  },
+  {
+    "id": "p28",
+    "name": "Damla Özden",
+    "city": "Lefkoşa",
+    "areas": [
+      "Lefkoşa",
+      "Girne"
+    ],
+    "cat": "categories0",
+    "years": 6,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 1550,
+    "pic": 1,
+    "about": "Lefkoşa ve çevresinde ev ve yaşam alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p28"
+  },
+  {
+    "id": "p29",
+    "name": "Oğuz Yalın",
+    "city": "Girne",
+    "areas": [
+      "Girne",
+      "İskele"
+    ],
+    "cat": "categories2",
+    "years": 7,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 400,
+    "pic": 3,
+    "about": "Girne ve çevresinde nakliye ve taşımacılık alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p29"
+  },
+  {
+    "id": "p30",
+    "name": "Barış Koral",
+    "city": "İskele",
+    "areas": [
+      "İskele",
+      "Güzelyurt"
+    ],
+    "cat": "categories3",
+    "years": 8,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 550,
+    "pic": 6,
+    "about": "İskele ve çevresinde bahçe ve dış mekan alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p30"
+  },
+  {
+    "id": "p31",
+    "name": "Aslı Akın",
+    "city": "Güzelyurt",
+    "areas": [
+      "Güzelyurt",
+      "Lefke"
+    ],
+    "cat": "categories4",
+    "years": 9,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": true,
+    "verified": false,
+    "price": 650,
+    "pic": 7,
+    "about": "Güzelyurt ve çevresinde eğitim alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p31"
+  },
+  {
+    "id": "p32",
+    "name": "Murat Soyer",
+    "city": "Lefke",
+    "areas": [
+      "Lefke",
+      "Gazimağusa"
+    ],
+    "cat": "categories5",
+    "years": 10,
+    "lang": "TR",
+    "available": false,
+    "urgent": false,
+    "verified": true,
+    "price": 800,
+    "pic": 5,
+    "about": "Lefke ve çevresinde dijital hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p32"
+  },
+  {
+    "id": "p33",
+    "name": "Mete Günay",
+    "city": "Gazimağusa",
+    "areas": [
+      "Gazimağusa",
+      "Lefkoşa"
+    ],
+    "cat": "categories6",
+    "years": 11,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 950,
+    "pic": 8,
+    "about": "Gazimağusa ve çevresinde araç hizmetleri alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p33"
+  },
+  {
+    "id": "p34",
+    "name": "Leyla Özden",
+    "city": "Lefkoşa",
+    "areas": [
+      "Lefkoşa",
+      "Girne"
+    ],
+    "cat": "categories7",
+    "years": 12,
+    "lang": "TR, EN",
+    "available": true,
+    "urgent": false,
+    "verified": true,
+    "price": 1100,
+    "pic": 9,
+    "about": "Lefkoşa ve çevresinde etkinlik ve organizasyon alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p34"
+  },
+  {
+    "id": "p35",
+    "name": "Yiğit Yalın",
+    "city": "Girne",
+    "areas": [
+      "Girne",
+      "İskele"
+    ],
+    "cat": "categories8",
+    "years": 13,
+    "lang": "TR",
+    "available": true,
+    "urgent": false,
+    "verified": false,
+    "price": 1200,
+    "pic": 10,
+    "about": "Girne ve çevresinde günlük ve ek hizmetler alanında çalışıyorum. İşe başlamadan önce kapsamı ve maliyeti birlikte netleştiriyoruz.",
+    "photo": "p35"
+  }
+]

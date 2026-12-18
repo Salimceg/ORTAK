@@ -1,0 +1,72 @@
+[
+  {
+    "sender": "p0",
+    "to": "c",
+    "body": "Merhaba, Klima Servisi için hangi tarih size uygun?",
+    "date": "2026-12-10 10:00",
+    "id": "messages0"
+  },
+  {
+    "sender": "p1",
+    "to": "c",
+    "body": "Merhaba, Ev Temizliği için hangi tarih size uygun?",
+    "date": "2026-12-10 10:01",
+    "id": "messages1"
+  },
+  {
+    "sender": "p2",
+    "to": "c",
+    "body": "Merhaba, Evden Eve Nakliyat için hangi tarih size uygun?",
+    "date": "2026-12-10 10:02",
+    "id": "messages2"
+  },
+  {
+    "sender": "p3",
+    "to": "c",
+    "body": "Merhaba, Bahçe Bakımı için hangi tarih size uygun?",
+    "date": "2026-12-10 10:03",
+    "id": "messages3"
+  },
+  {
+    "sender": "p4",
+    "to": "c",
+    "body": "Merhaba, Matematik Özel Ders için hangi tarih size uygun?",
+    "date": "2026-12-10 10:04",
+    "id": "messages4"
+  },
+  {
+    "sender": "p5",
+    "to": "c",
+    "body": "Merhaba, Web Tasarım için hangi tarih size uygun?",
+    "date": "2026-12-10 10:05",
+    "id": "messages5"
+  },
+  {
+    "sender": "p6",
+    "to": "c",
+    "body": "Merhaba, Araç Yıkama için hangi tarih size uygun?",
+    "date": "2026-12-10 10:06",
+    "id": "messages6"
+  },
+  {
+    "sender": "p7",
+    "to": "c",
+    "body": "Merhaba, Fotoğrafçılık için hangi tarih size uygun?",
+    "date": "2026-12-10 10:07",
+    "id": "messages7"
+  },
+  {
+    "sender": "p8",
+    "to": "c",
+    "body": "Merhaba, Günlük İş Desteği için hangi tarih size uygun?",
+    "date": "2026-12-10 10:08",
+    "id": "messages8"
+  },
+  {
+    "sender": "p9",
+    "to": "c",
+    "body": "Merhaba, Klima Servisi için hangi tarih size uygun?",
+    "date": "2026-12-10 10:09",
+    "id": "messages9"
+  }
+]

@@ -1,0 +1,143 @@
+header {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+  border-bottom: var(--line);
+  font-size: 14px;
+}
+.bar,
+.between,
+.row,
+nav,
+.tools,
+.brand,
+.trust,
+.chips {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.bar,
+.between,
+.trust {
+  justify-content: space-between;
+}
+.bar {
+  height: 80px;
+}
+.bar,
+nav,
+.tools {
+  white-space: nowrap;
+}
+nav,
+.tools {
+  gap: clamp(12px, 1.55vw, 24px);
+}
+.brand {
+  font-size: 28px;
+  letter-spacing: -1.3px;
+  font-weight: 760;
+  color: var(--blue);
+  gap: 7px;
+}
+.brand img {
+  width: 38px;
+  border-radius: 0;
+}
+.btn,
+.soft,
+.danger {
+  background: var(--blue);
+  color: white;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 44px;
+}
+.btn:hover {
+  background: var(--dark);
+  color: white;
+}
+.soft {
+  color: var(--dark);
+  background: var(--light);
+}
+.soft:hover {
+  background: #dbeafe;
+}
+.danger {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+.plain {
+  font-weight: 550;
+  font-size: 14px;
+}
+.mobile,
+.bottom {
+  display: none;
+}
+.row,
+.between,
+.trust {
+  flex-wrap: wrap;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr));
+  gap: 20px;
+}
+.content {
+  padding: 44px 0 72px;
+}
+article,
+dialog {
+  background: white;
+  padding: 22px;
+  border: var(--line);
+  border-radius: 18px;
+  box-shadow: 0 4px 18px #0f172a06;
+}
+article + article {
+  margin-top: 16px;
+}
+.grid article {
+  margin: 0;
+}
+.note {
+  font-size: 13px;
+  color: #52637b;
+  background: var(--bg);
+  padding: 12px;
+  border-radius: 10px;
+  margin: 12px 0 20px;
+}
+dialog {
+  max-width: min(94%, 540px);
+  width: 100%;
+  max-height: 90dvh;
+  padding: 30px;
+}
+dialog::backdrop {
+  background: #0f172a70;
+  backdrop-filter: blur(4px);
+}
+.close {
+  float: right;
+  font-size: 0;
+  padding: 4px;
+}
+#toast:not(:empty) {
+  position: fixed;
+  bottom: 85px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  z-index: 15;
+}

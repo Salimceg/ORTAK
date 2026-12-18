@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Ev ve Yaşam",
+    "icon": "sparkles",
+    "pic": 1,
+    "items": [
+      "Ev Temizliği",
+      "Ofis Temizliği",
+      "Halı Yıkama",
+      "Cam Temizliği",
+      "Koltuk Yıkama"
+    ],
+    "id": "categories0"
+  },
+  {
+    "name": "Tamirat ve Tadilat",
+    "icon": "wrench",
+    "pic": 0,
+    "items": [
+      "Klima Servisi",
+      "Elektrikçi",
+      "Su Tesisatçısı",
+      "Boya Badana",
+      "Marangoz",
+      "Çilingir",
+      "Mobilya Montajı",
+      "Beyaz Eşya Tamiri"
+    ],
+    "id": "categories1"
+  },
+  {
+    "name": "Nakliye ve Taşımacılık",
+    "icon": "truck",
+    "pic": 3,
+    "items": [
+      "Evden Eve Nakliyat",
+      "Öğrenci Taşımacılığı",
+      "Mobilya Taşıma",
+      "Küçük Eşya Taşıma",
+      "Kurye Hizmetleri"
+    ],
+    "id": "categories2"
+  },
+  {
+    "name": "Bahçe ve Dış Mekan",
+    "icon": "trees",
+    "pic": 6,
+    "items": [
+      "Bahçe Bakımı",
+      "Peyzaj",
+      "Havuz Temizliği",
+      "Ağaç Budama"
+    ],
+    "id": "categories3"
+  },
+  {
+    "name": "Eğitim",
+    "icon": "graduation-cap",
+    "pic": 7,
+    "items": [
+      "Matematik Özel Ders",
+      "İngilizce Özel Ders",
+      "Yazılım Eğitimi",
+      "Müzik Eğitimi",
+      "Spor Eğitimi"
+    ],
+    "id": "categories4"
+  },
+  {
+    "name": "Dijital Hizmetler",
+    "icon": "monitor",
+    "pic": 5,
+    "items": [
+      "Web Tasarım",
+      "Grafik Tasarım",
+      "Logo Tasarımı",
+      "Sosyal Medya Yönetimi",
+      "Video Editing",
+      "Yazılım Geliştirme",
+      "Çeviri"
+    ],
+    "id": "categories5"
+  },
+  {
+    "name": "Araç Hizmetleri",
+    "icon": "car",
+    "pic": 8,
+    "items": [
+      "Araç Yıkama",
+      "Oto Elektrik",
+      "Mobil Araç Bakım",
+      "Oto Detaylandırma",
+      "Lastik Hizmetleri"
+    ],
+    "id": "categories6"
+  },
+  {
+    "name": "Etkinlik ve Organizasyon",
+    "icon": "camera",
+    "pic": 9,
+    "items": [
+      "Fotoğrafçılık",
+      "Video Çekimi",
+      "Organizasyon",
+      "DJ",
+      "Catering"
+    ],
+    "id": "categories7"
+  },
+  {
+    "name": "Günlük ve Ek Hizmetler",
+    "icon": "paw-print",
+    "pic": 10,
+    "items": [
+      "Günlük İş Desteği",
+      "Evcil Hayvan Bakımı",
+      "Alışveriş Desteği",
+      "Bilgisayar Tamiri",
+      "Teknik Destek"
+    ],
+    "id": "categories8"
+  }
+]

@@ -1,0 +1,151 @@
+@import "variables.css";
+@import "components.css";
+@import "homepage.css";
+@import "marketplace.css";
+@import "dashboard.css";
+@import "responsive.css";
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  font:
+    15px/1.55 Inter,
+    system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.wrap {
+  width: min(90%, 1240px);
+  margin: auto;
+}
+main {
+  min-height: 75vh;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0 0 16px;
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+h1 {
+  font-size: clamp(28px, 3vw, 40px);
+}
+h2 {
+  font-size: clamp(23px, 2.4vw, 32px);
+}
+h3 {
+  font-size: 20px;
+}
+p {
+  color: #475569;
+}
+a,
+button,
+summary {
+  cursor: pointer;
+  transition: 0.18s;
+}
+a,
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 550;
+}
+button {
+  border: none;
+  background: none;
+  padding: 0;
+}
+a:hover,
+button:hover,
+.active {
+  color: var(--blue);
+}
+svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
+  vertical-align: middle;
+}
+input,
+select,
+button,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+input,
+select,
+textarea {
+  background: white;
+  border: var(--line);
+  border-radius: 10px;
+  width: 100%;
+  padding: 11px;
+}
+input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  accent-color: var(--blue);
+}
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 550;
+}
+form,
+.stack {
+  display: grid;
+  gap: 16px;
+}
+:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 2px;
+}
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+}
+section {
+  scroll-margin: 95px;
+}
+details {
+  border-bottom: var(--line);
+  padding: 16px 0;
+}
+summary {
+  font-weight: 600;
+}
+details p {
+  margin: 12px 0;
+}
+footer {
+  padding: 42px 0;
+  background: var(--bg);
+  border-top: var(--line);
+  font-size: 14px;
+}
+footer .row {
+  margin: 24px 0;
+  gap: 20px;
+}

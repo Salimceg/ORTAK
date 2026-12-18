@@ -1,0 +1,1010 @@
+[
+  {
+    "provider": "p0",
+    "owner": "sample",
+    "item": "Klima Servisi",
+    "score": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-10",
+    "id": "reviews0"
+  },
+  {
+    "provider": "p0",
+    "owner": "sample",
+    "item": "Klima Servisi",
+    "score": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-10",
+    "id": "reviews1"
+  },
+  {
+    "provider": "p1",
+    "owner": "sample",
+    "item": "Ev Temizliği",
+    "score": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-11",
+    "id": "reviews2"
+  },
+  {
+    "provider": "p1",
+    "owner": "sample",
+    "item": "Ev Temizliği",
+    "score": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-11",
+    "id": "reviews3"
+  },
+  {
+    "provider": "p2",
+    "owner": "sample",
+    "item": "Evden Eve Nakliyat",
+    "score": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-12",
+    "id": "reviews4"
+  },
+  {
+    "provider": "p2",
+    "owner": "sample",
+    "item": "Evden Eve Nakliyat",
+    "score": [
+      5,
+      4,
+      3,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-12",
+    "id": "reviews5"
+  },
+  {
+    "provider": "p3",
+    "owner": "sample",
+    "item": "Bahçe Bakımı",
+    "score": [
+      5,
+      4,
+      5,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-13",
+    "id": "reviews6"
+  },
+  {
+    "provider": "p3",
+    "owner": "sample",
+    "item": "Bahçe Bakımı",
+    "score": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-13",
+    "id": "reviews7"
+  },
+  {
+    "provider": "p4",
+    "owner": "sample",
+    "item": "Matematik Özel Ders",
+    "score": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-14",
+    "id": "reviews8"
+  },
+  {
+    "provider": "p4",
+    "owner": "sample",
+    "item": "Matematik Özel Ders",
+    "score": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-14",
+    "id": "reviews9"
+  },
+  {
+    "provider": "p5",
+    "owner": "sample",
+    "item": "Web Tasarım",
+    "score": [
+      5,
+      4,
+      3,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-15",
+    "id": "reviews10"
+  },
+  {
+    "provider": "p5",
+    "owner": "sample",
+    "item": "Web Tasarım",
+    "score": [
+      5,
+      5,
+      3,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-15",
+    "id": "reviews11"
+  },
+  {
+    "provider": "p6",
+    "owner": "sample",
+    "item": "Araç Yıkama",
+    "score": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-16",
+    "id": "reviews12"
+  },
+  {
+    "provider": "p6",
+    "owner": "sample",
+    "item": "Araç Yıkama",
+    "score": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-16",
+    "id": "reviews13"
+  },
+  {
+    "provider": "p7",
+    "owner": "sample",
+    "item": "Fotoğrafçılık",
+    "score": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-17",
+    "id": "reviews14"
+  },
+  {
+    "provider": "p7",
+    "owner": "sample",
+    "item": "Fotoğrafçılık",
+    "score": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-17",
+    "id": "reviews15"
+  },
+  {
+    "provider": "p8",
+    "owner": "sample",
+    "item": "Günlük İş Desteği",
+    "score": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-18",
+    "id": "reviews16"
+  },
+  {
+    "provider": "p8",
+    "owner": "sample",
+    "item": "Günlük İş Desteği",
+    "score": [
+      5,
+      4,
+      3,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-18",
+    "id": "reviews17"
+  },
+  {
+    "provider": "p9",
+    "owner": "sample",
+    "item": "Elektrikçi",
+    "score": [
+      5,
+      4,
+      5,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-19",
+    "id": "reviews18"
+  },
+  {
+    "provider": "p9",
+    "owner": "sample",
+    "item": "Elektrikçi",
+    "score": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-19",
+    "id": "reviews19"
+  },
+  {
+    "provider": "p10",
+    "owner": "sample",
+    "item": "Ofis Temizliği",
+    "score": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-20",
+    "id": "reviews20"
+  },
+  {
+    "provider": "p10",
+    "owner": "sample",
+    "item": "Ofis Temizliği",
+    "score": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-20",
+    "id": "reviews21"
+  },
+  {
+    "provider": "p11",
+    "owner": "sample",
+    "item": "Öğrenci Taşımacılığı",
+    "score": [
+      5,
+      4,
+      3,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-21",
+    "id": "reviews22"
+  },
+  {
+    "provider": "p11",
+    "owner": "sample",
+    "item": "Öğrenci Taşımacılığı",
+    "score": [
+      5,
+      5,
+      3,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-21",
+    "id": "reviews23"
+  },
+  {
+    "provider": "p12",
+    "owner": "sample",
+    "item": "Peyzaj",
+    "score": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-22",
+    "id": "reviews24"
+  },
+  {
+    "provider": "p12",
+    "owner": "sample",
+    "item": "Peyzaj",
+    "score": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-22",
+    "id": "reviews25"
+  },
+  {
+    "provider": "p13",
+    "owner": "sample",
+    "item": "İngilizce Özel Ders",
+    "score": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-23",
+    "id": "reviews26"
+  },
+  {
+    "provider": "p13",
+    "owner": "sample",
+    "item": "İngilizce Özel Ders",
+    "score": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-23",
+    "id": "reviews27"
+  },
+  {
+    "provider": "p14",
+    "owner": "sample",
+    "item": "Grafik Tasarım",
+    "score": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-24",
+    "id": "reviews28"
+  },
+  {
+    "provider": "p14",
+    "owner": "sample",
+    "item": "Grafik Tasarım",
+    "score": [
+      5,
+      4,
+      3,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-24",
+    "id": "reviews29"
+  },
+  {
+    "provider": "p15",
+    "owner": "sample",
+    "item": "Oto Elektrik",
+    "score": [
+      5,
+      4,
+      5,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-25",
+    "id": "reviews30"
+  },
+  {
+    "provider": "p15",
+    "owner": "sample",
+    "item": "Oto Elektrik",
+    "score": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-25",
+    "id": "reviews31"
+  },
+  {
+    "provider": "p16",
+    "owner": "sample",
+    "item": "Video Çekimi",
+    "score": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-26",
+    "id": "reviews32"
+  },
+  {
+    "provider": "p16",
+    "owner": "sample",
+    "item": "Video Çekimi",
+    "score": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-26",
+    "id": "reviews33"
+  },
+  {
+    "provider": "p17",
+    "owner": "sample",
+    "item": "Evcil Hayvan Bakımı",
+    "score": [
+      5,
+      4,
+      3,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-27",
+    "id": "reviews34"
+  },
+  {
+    "provider": "p17",
+    "owner": "sample",
+    "item": "Evcil Hayvan Bakımı",
+    "score": [
+      5,
+      5,
+      3,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-27",
+    "id": "reviews35"
+  },
+  {
+    "provider": "p18",
+    "owner": "sample",
+    "item": "Su Tesisatçısı",
+    "score": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-10",
+    "id": "reviews36"
+  },
+  {
+    "provider": "p18",
+    "owner": "sample",
+    "item": "Su Tesisatçısı",
+    "score": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-10",
+    "id": "reviews37"
+  },
+  {
+    "provider": "p19",
+    "owner": "sample",
+    "item": "Halı Yıkama",
+    "score": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-11",
+    "id": "reviews38"
+  },
+  {
+    "provider": "p19",
+    "owner": "sample",
+    "item": "Halı Yıkama",
+    "score": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-11",
+    "id": "reviews39"
+  },
+  {
+    "provider": "p20",
+    "owner": "sample",
+    "item": "Mobilya Taşıma",
+    "score": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-12",
+    "id": "reviews40"
+  },
+  {
+    "provider": "p20",
+    "owner": "sample",
+    "item": "Mobilya Taşıma",
+    "score": [
+      5,
+      4,
+      3,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-12",
+    "id": "reviews41"
+  },
+  {
+    "provider": "p21",
+    "owner": "sample",
+    "item": "Havuz Temizliği",
+    "score": [
+      5,
+      4,
+      5,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-13",
+    "id": "reviews42"
+  },
+  {
+    "provider": "p21",
+    "owner": "sample",
+    "item": "Havuz Temizliği",
+    "score": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-13",
+    "id": "reviews43"
+  },
+  {
+    "provider": "p22",
+    "owner": "sample",
+    "item": "Yazılım Eğitimi",
+    "score": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-14",
+    "id": "reviews44"
+  },
+  {
+    "provider": "p22",
+    "owner": "sample",
+    "item": "Yazılım Eğitimi",
+    "score": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-14",
+    "id": "reviews45"
+  },
+  {
+    "provider": "p23",
+    "owner": "sample",
+    "item": "Logo Tasarımı",
+    "score": [
+      5,
+      4,
+      3,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-15",
+    "id": "reviews46"
+  },
+  {
+    "provider": "p23",
+    "owner": "sample",
+    "item": "Logo Tasarımı",
+    "score": [
+      5,
+      5,
+      3,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-15",
+    "id": "reviews47"
+  },
+  {
+    "provider": "p24",
+    "owner": "sample",
+    "item": "Mobil Araç Bakım",
+    "score": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-16",
+    "id": "reviews48"
+  },
+  {
+    "provider": "p24",
+    "owner": "sample",
+    "item": "Mobil Araç Bakım",
+    "score": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-16",
+    "id": "reviews49"
+  },
+  {
+    "provider": "p25",
+    "owner": "sample",
+    "item": "Organizasyon",
+    "score": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-17",
+    "id": "reviews50"
+  },
+  {
+    "provider": "p25",
+    "owner": "sample",
+    "item": "Organizasyon",
+    "score": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-17",
+    "id": "reviews51"
+  },
+  {
+    "provider": "p26",
+    "owner": "sample",
+    "item": "Alışveriş Desteği",
+    "score": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-18",
+    "id": "reviews52"
+  },
+  {
+    "provider": "p26",
+    "owner": "sample",
+    "item": "Alışveriş Desteği",
+    "score": [
+      5,
+      4,
+      3,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-18",
+    "id": "reviews53"
+  },
+  {
+    "provider": "p27",
+    "owner": "sample",
+    "item": "Boya Badana",
+    "score": [
+      5,
+      4,
+      5,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-19",
+    "id": "reviews54"
+  },
+  {
+    "provider": "p27",
+    "owner": "sample",
+    "item": "Boya Badana",
+    "score": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-19",
+    "id": "reviews55"
+  },
+  {
+    "provider": "p28",
+    "owner": "sample",
+    "item": "Cam Temizliği",
+    "score": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-20",
+    "id": "reviews56"
+  },
+  {
+    "provider": "p28",
+    "owner": "sample",
+    "item": "Cam Temizliği",
+    "score": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-20",
+    "id": "reviews57"
+  },
+  {
+    "provider": "p29",
+    "owner": "sample",
+    "item": "Küçük Eşya Taşıma",
+    "score": [
+      5,
+      4,
+      3,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-21",
+    "id": "reviews58"
+  },
+  {
+    "provider": "p29",
+    "owner": "sample",
+    "item": "Küçük Eşya Taşıma",
+    "score": [
+      5,
+      5,
+      3,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-21",
+    "id": "reviews59"
+  },
+  {
+    "provider": "p30",
+    "owner": "sample",
+    "item": "Ağaç Budama",
+    "score": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-22",
+    "id": "reviews60"
+  },
+  {
+    "provider": "p30",
+    "owner": "sample",
+    "item": "Ağaç Budama",
+    "score": [
+      5,
+      4,
+      5,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-22",
+    "id": "reviews61"
+  },
+  {
+    "provider": "p31",
+    "owner": "sample",
+    "item": "Müzik Eğitimi",
+    "score": [
+      5,
+      4,
+      4,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-23",
+    "id": "reviews62"
+  },
+  {
+    "provider": "p31",
+    "owner": "sample",
+    "item": "Müzik Eğitimi",
+    "score": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-23",
+    "id": "reviews63"
+  },
+  {
+    "provider": "p32",
+    "owner": "sample",
+    "item": "Sosyal Medya Yönetimi",
+    "score": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-24",
+    "id": "reviews64"
+  },
+  {
+    "provider": "p32",
+    "owner": "sample",
+    "item": "Sosyal Medya Yönetimi",
+    "score": [
+      5,
+      4,
+      3,
+      4
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-24",
+    "id": "reviews65"
+  },
+  {
+    "provider": "p33",
+    "owner": "sample",
+    "item": "Oto Detaylandırma",
+    "score": [
+      5,
+      4,
+      5,
+      5
+    ],
+    "body": "Zamanında geldi, her aşamayı anlattı.",
+    "date": "2026-11-25",
+    "id": "reviews66"
+  },
+  {
+    "provider": "p33",
+    "owner": "sample",
+    "item": "Oto Detaylandırma",
+    "score": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-25",
+    "id": "reviews67"
+  },
+  {
+    "provider": "p34",
+    "owner": "sample",
+    "item": "DJ",
+    "score": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "body": "Fiyat baştan belliydi. Tekrar tercih ederim.",
+    "date": "2026-11-26",
+    "id": "reviews68"
+  },
+  {
+    "provider": "p34",
+    "owner": "sample",
+    "item": "DJ",
+    "score": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-26",
+    "id": "reviews69"
+  },
+  {
+    "provider": "p35",
+    "owner": "sample",
+    "item": "Bilgisayar Tamiri",
+    "score": [
+      5,
+      4,
+      3,
+      5
+    ],
+    "body": "İletişim çok iyiydi, teşekkürler.",
+    "date": "2026-11-27",
+    "id": "reviews70"
+  },
+  {
+    "provider": "p35",
+    "owner": "sample",
+    "item": "Bilgisayar Tamiri",
+    "score": [
+      5,
+      5,
+      3,
+      4
+    ],
+    "body": "Çok temiz çalıştı, sonuçtan memnun kaldım.",
+    "date": "2026-11-27",
+    "id": "reviews71"
+  }
+]
