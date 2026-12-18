@@ -186,3 +186,24 @@ em {
 .hero {
   padding-block: clamp(36px, 3.55vw, 64px);
 }
+
+.home-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.home-actions > * {
+  padding: 12px 20px;
+  min-height: 48px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.quote-choice {
+  background: white;
+  border: 1px solid #b7ccef;
+  color: var(--dark);
+}
+#home-search {
+  margin-top: 16px;
+}
