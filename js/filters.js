@@ -66,7 +66,7 @@ routes.services = () =>
       )
       .join(""),
   ) +
-  '<h2 class="space">Hizmet İlanları</h2>' +
+  '<h2 class="space" id="listings">Hizmet İlanları</h2>' +
   demo() +
   grid(db.services.filter(live).map(serviceCard).join(""));
 const urgentNote = () =>

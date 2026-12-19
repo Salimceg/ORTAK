@@ -126,7 +126,8 @@ img {
   object-fit: cover;
   border-radius: 14px;
 }
-section {
+section,
+h2[id] {
   scroll-margin: 95px;
 }
 details {
