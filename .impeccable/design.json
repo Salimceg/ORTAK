@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "title": "Design System: AdaHizmet",
+  "extensions": {
+    "colorMeta": {
+      "girne-harbor-blue": { "role": "primary", "displayName": "Girne Limanı Mavisi", "canonical": "#2563eb", "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#60a5fa", "#93c5fd", "#dbeafe", "#eff6ff"] },
+      "harbor-deep": { "role": "primary", "displayName": "Liman Derini", "canonical": "#1d4ed8" },
+      "harbor-mist": { "role": "primary", "displayName": "Liman Pusu", "canonical": "#eff6ff" },
+      "hero-wash": { "role": "primary", "displayName": "Hero Yıkaması", "canonical": "#edf5ff" },
+      "selected-wash": { "role": "primary", "displayName": "Seçim Yıkaması", "canonical": "#dbeafe" },
+      "focus-sky": { "role": "primary", "displayName": "Odak Gökyüzü", "canonical": "#60a5fa" },
+      "ink": { "role": "neutral", "displayName": "Mürekkep", "canonical": "#0f172a", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#e2e8f0", "#f8fafc"] },
+      "body-slate": { "role": "neutral", "displayName": "Gövde Slate", "canonical": "#475569" },
+      "muted-slate": { "role": "neutral", "displayName": "Sessiz Slate", "canonical": "#64748b" },
+      "hairline": { "role": "neutral", "displayName": "Saç Teli", "canonical": "#e2e8f0" },
+      "paper": { "role": "neutral", "displayName": "Kâğıt", "canonical": "#f8fafc" },
+      "white": { "role": "neutral", "displayName": "Beyaz", "canonical": "#ffffff" },
+      "success": { "role": "status", "displayName": "Başarı", "canonical": "#10b981", "tonalRamp": ["#064e3b", "#065f46", "#047857", "#059669", "#10b981", "#6ee7b7", "#d1fae5", "#ecfdf5"] },
+      "success-text": { "role": "status", "displayName": "Başarı Metni", "canonical": "#047857" },
+      "rating-amber": { "role": "status", "displayName": "Puan Kehribarı", "canonical": "#995700" },
+      "warn": { "role": "status", "displayName": "Uyarı", "canonical": "#f59e0b", "tonalRamp": ["#451a03", "#78350f", "#b45309", "#d97706", "#f59e0b", "#fcd34d", "#fef3c7", "#fffbeb"] },
+      "error": { "role": "status", "displayName": "Hata", "canonical": "#ef4444", "tonalRamp": ["#450a0a", "#7f1d1d", "#b91c1c", "#dc2626", "#ef4444", "#fca5a5", "#fee2e2", "#fef2f2"] },
+      "danger-text": { "role": "status", "displayName": "Tehlike Metni", "canonical": "#b91c1c" },
+      "danger-wash": { "role": "status", "displayName": "Tehlike Yıkaması", "canonical": "#fef2f2" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Yalnızca ana sayfa hero başlığı." },
+      "headline": { "displayName": "Headline", "purpose": "Sayfa h1." },
+      "title": { "displayName": "Title", "purpose": "Bölüm h2." },
+      "subtitle": { "displayName": "Subtitle", "purpose": "Kart ve alt bölüm h3." },
+      "body": { "displayName": "Body", "purpose": "Tüm gövde metni." },
+      "label": { "displayName": "Label", "purpose": "Form etiketleri, düğmeler, navigasyon." },
+      "eyebrow": { "displayName": "Eyebrow", "purpose": "Hero üstü bağlam etiketi." },
+      "brand": { "displayName": "Brand", "purpose": "Yalnızca logo yazısı." }
+    },
+    "shadows": [
+      { "name": "kart-esintisi", "value": "0 4px 18px #0f172a06", "purpose": "Tüm article ve dialog kartları." },
+      { "name": "arama-kaldirmasi", "value": "0 7px 25px #1e40731a", "purpose": "Yalnızca hero arama çubuğu." },
+      { "name": "modal-perdesi", "value": "background #0f172a70; backdrop-filter blur(4px)", "purpose": "Dialog arka planı." }
+    ],
+    "motion": [
+      { "name": "standard", "value": "0.18s ease", "purpose": "Link, düğme ve summary geçişleri." },
+      { "name": "image-lift", "value": "transform 0.22s ease, translateY(-4px)", "purpose": "Kategori kartı görseli hover." }
+    ],
+    "breakpoints": [
+      { "name": "xxs", "value": "350px" },
+      { "name": "xs", "value": "380px" },
+      { "name": "mobile", "value": "760px" },
+      { "name": "tablet", "value": "950px" },
+      { "name": "laptop", "value": "1180px" },
+      { "name": "desktop", "value": "1220px" },
+      { "name": "desktop-mid", "value": "1320px" },
+      { "name": "wide", "value": "1441px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Sayfadaki birincil eylem.",
+      "html": "<button class=\"ds-btn\">Teklif Gönder</button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; background:#2563eb; color:#fff; border:none; border-radius:10px; padding:12px 18px; min-height:44px; font:600 14px/1.55 Inter, system-ui, sans-serif; cursor:pointer; transition:0.18s; } .ds-btn:hover { background:#1d4ed8; } .ds-btn:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; } .ds-btn:active { background:#1e3a8a; }"
+    },
+    {
+      "name": "Soft Button",
+      "kind": "button",
+      "refersTo": "button-soft",
+      "description": "İkincil eylem.",
+      "html": "<button class=\"ds-soft\">Mesaj Gönder</button>",
+      "css": ".ds-soft { display:inline-flex; align-items:center; justify-content:center; background:#eff6ff; color:#1d4ed8; border:none; border-radius:10px; padding:12px 18px; min-height:44px; font:600 14px/1.55 Inter, system-ui, sans-serif; cursor:pointer; transition:0.18s; } .ds-soft:hover { background:#dbeafe; } .ds-soft:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; } .ds-soft:active { background:#bfdbfe; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Yıkıcı eylemler.",
+      "html": "<button class=\"ds-danger\">Talebi İptal Et</button>",
+      "css": ".ds-danger { display:inline-flex; align-items:center; justify-content:center; background:#fef2f2; color:#b91c1c; border:none; border-radius:10px; padding:12px 18px; min-height:44px; font:600 14px/1.55 Inter, system-ui, sans-serif; cursor:pointer; transition:0.18s; } .ds-danger:hover { background:#fee2e2; } .ds-danger:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; } .ds-danger:active { background:#fecaca; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Üstte etiketli form alanı.",
+      "html": "<label class=\"ds-label\">Bütçe (TRY)<input class=\"ds-input\" placeholder=\"1.250\"></label>",
+      "css": ".ds-label { display:grid; gap:6px; font:550 14px/1.55 Inter, system-ui, sans-serif; color:#0f172a; } .ds-input { background:#fff; border:1px solid #e2e8f0; border-radius:10px; width:100%; padding:11px; font:400 15px/1.55 Inter, system-ui, sans-serif; color:#0f172a; box-sizing:border-box; } .ds-input:hover { border-color:#cbd5e1; } .ds-input:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; }"
+    },
+    {
+      "name": "Category Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Hızlı kategori kısayolu.",
+      "html": "<a class=\"ds-chip\" href=\"#\">Klima Servisi</a>",
+      "css": ".ds-chip { display:inline-flex; align-items:center; border:1px solid #cddbeb; background:#f5f9ffbb; padding:7px 14px; color:#41536c; border-radius:24px; font:500 13px/1.55 Inter, system-ui, sans-serif; text-decoration:none; transition:0.18s; } .ds-chip:hover { background:#fff; border-color:#2563eb; color:#2563eb; } .ds-chip:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; } .ds-chip:active { background:#eff6ff; }"
+    },
+    {
+      "name": "Offer Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Teklif ve ilan içeriği için beyaz kart.",
+      "html": "<article class=\"ds-card\"><h3>Emre Koral</h3><p><span class=\"ds-rating\">★ 4,8</span> · Gazimağusa</p><strong class=\"ds-price\">1.250 TL</strong></article>",
+      "css": ".ds-card { background:#fff; padding:22px; border:1px solid #e2e8f0; border-radius:18px; box-shadow:0 4px 18px #0f172a06; font:400 15px/1.55 Inter, system-ui, sans-serif; color:#0f172a; } .ds-card h3 { margin:0 0 8px; font-size:20px; letter-spacing:-0.035em; line-height:1.2; } .ds-card p { margin:0 0 12px; color:#475569; } .ds-rating { color:#995700; font-weight:600; } .ds-price { font-size:20px; color:#0f172a; } .ds-card:hover { border-color:#cbd5e1; } .ds-card:focus-within { outline:3px solid #60a5fa; outline-offset:2px; }"
+    },
+    {
+      "name": "Hero Search Bar",
+      "kind": "custom",
+      "refersTo": "search-bar",
+      "description": "Signature: hizmet ve bölge alanlı ana arama.",
+      "html": "<form class=\"ds-search\"><label class=\"ds-sf\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input placeholder=\"Hangi hizmete ihtiyacın var?\"></label><label class=\"ds-sf ds-region\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/></svg><input placeholder=\"Bölge\"></label><button class=\"ds-search-btn\">Hizmet Ara</button></form>",
+      "css": ".ds-search { display:flex; align-items:center; background:#fff; border-radius:16px; box-shadow:0 7px 25px #1e40731a; border:1px solid #dfe7f3; padding:9px; max-width:780px; font-family:Inter, system-ui, sans-serif; } .ds-sf { display:flex; align-items:center; gap:6px; padding:0 14px; flex:1; } .ds-region { flex:0 0 200px; border-left:1px solid #e2e8f0; } .ds-sf svg { width:22px; height:22px; color:#64748b; flex:none; } .ds-sf input { border:0; font:450 15px Inter, system-ui, sans-serif; padding:6px; width:100%; outline:none; } .ds-search:focus-within { border-color:#60a5fa; } .ds-search-btn { background:#2563eb; color:#fff; border:none; border-radius:10px; padding:16px 27px; font:600 16px Inter, system-ui, sans-serif; cursor:pointer; transition:0.18s; } .ds-search-btn:hover { background:#1d4ed8; } .ds-search-btn:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; } .ds-search-btn:active { background:#1e3a8a; }"
+    },
+    {
+      "name": "Dashboard Side Nav",
+      "kind": "nav",
+      "refersTo": "side-nav-item-active",
+      "description": "Panel kenar menüsü, aktif öğe Seçim Yıkaması zeminli.",
+      "html": "<nav class=\"ds-side\"><a class=\"ds-side-a ds-active\" href=\"#\">Gelen Teklifler</a><a class=\"ds-side-a\" href=\"#\">Taleplerim</a><a class=\"ds-side-a\" href=\"#\">Mesajlar</a></nav>",
+      "css": ".ds-side { display:flex; flex-direction:column; gap:6px; border-radius:16px; background:#f8fafc; padding:12px; width:220px; font:550 14px/1.55 Inter, system-ui, sans-serif; } .ds-side-a { display:flex; padding:10px; border-radius:9px; color:#0f172a; text-decoration:none; transition:0.18s; } .ds-side-a:hover { color:#2563eb; } .ds-side-a:focus-visible { outline:3px solid #60a5fa; outline-offset:2px; } .ds-side-a:active { background:#eff6ff; } .ds-active { background:#dbeafe; color:#2563eb; }"
+    },
+    {
+      "name": "Message Bubbles",
+      "kind": "custom",
+      "refersTo": "bubble-sent",
+      "description": "Gelen (beyaz) ve gönderilen (mavi) sohbet balonları.",
+      "html": "<div class=\"ds-log\"><div class=\"ds-bubble\">Yarın 10:00 uygun mu?<small>09:12</small></div><div class=\"ds-bubble ds-sent\">Evet, uygun.<small>09:14</small></div></div>",
+      "css": ".ds-log { padding:16px; background:#f8fafc; border-radius:16px; font:400 15px/1.55 Inter, system-ui, sans-serif; display:flex; flex-direction:column; } .ds-bubble { width:fit-content; max-width:80%; background:#fff; border:1px solid #e2e8f0; border-radius:16px 16px 16px 0; padding:12px; margin:10px 0; color:#0f172a; } .ds-bubble small { display:block; opacity:0.8; margin-top:6px; font-size:12px; } .ds-sent { margin-left:auto; background:#2563eb; color:#fff; border-color:#2563eb; border-radius:16px 16px 0 16px; } .ds-bubble:hover { border-color:#cbd5e1; } .ds-sent:hover { border-color:#1d4ed8; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Şeffaf Teklif Masası",
+    "overview": "AdaHizmet her şeyi açıkça önüne seren düzenli bir masa gibi davranır. Teklifler, fiyatlar, puanlar ve kimin ne zaman ne yaptığı tek bakışta okunur ve yan yana karşılaştırılabilir. Arayüz kalabalığı değil, netliği sunar. Beyaz kâğıt zemin, ince saç teli çizgileri ve tek bir güçlü mavi vurgu dikkati bir sonraki karara çeker.\n\nMavi yalnızca eylem ve seçimi işaret eder. Geri kalan her şey sakin slate tonlarında durur, böylece \"ne yapmalıyım?\" sorusunun cevabı her ekranda tek bir yerde parlar. Yumuşak köşeler ve neredeyse algılanmayan gölgeler sıcaklık verir ama süs olmaz. Derinlik, katman gösterisi için değil, kartları zeminden ayırmak için kullanılır.\n\nBilinçli olarak reddedilenler: kalabalık ilan siteleri (yoğun, reklamlı, bağıran listeler) ve jenerik SaaS şablonları (mor gradyanlar, cam efektleri, amaçsız ikon kartları).",
+    "keyCharacteristics": [
+      "Tek vurgu rengi (Girne Limanı Mavisi), geri kalanı slate nötrler",
+      "Beyaz kartlar, 1px saç teli kenarlıklar ve neredeyse görünmez ambient gölge",
+      "Inter tek aile, başlıklarda sıkı negatif harf aralığı",
+      "Dokunma hedefleri en az 44px, sticky üst bar ve mobilde alt sekme çubuğu",
+      "Gerçek fotoğraflar yumuşak köşelerle, dekoratif illüstrasyon yok"
+    ],
+    "rules": [
+      { "name": "The One Harbor Rule", "body": "Bir ekranda vurgu rengi yalnızca Girne Limanı Mavisi ailesidir. İkinci bir marka rengi eklenmez. Durum renkleri dekorasyon için kullanılmaz.", "section": "colors" },
+      { "name": "The Earned Color Rule", "body": "Yeşil, kehribar ve kırmızı yalnızca gerçek bir durumu (onay, puan, hata) bildirir. Hiçbiri \"canlılık katmak\" için kullanılmaz.", "section": "colors" },
+      { "name": "The Tight Headline Rule", "body": "Başlıklar her zaman negatif harf aralığıyla yazılır (-0.035em, hero'da -0.052em). Gövde metni doğal aralıkta kalır.", "section": "typography" },
+      { "name": "The One Lift Rule", "body": "Belirgin gölge sayfada tek bir öğeye, birincil giriş noktasına (arama) aittir. Diğer kartlar kenarlıkla ayrılır, gölgeyle değil.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do birincil eylemi Girne Limanı Mavisi (#2563eb) düğmeyle, ikincil eylemi Liman Pusu (#eff6ff) soft düğmeyle göster.",
+      "Do kartları beyaz zemin, `1px solid #e2e8f0` kenarlık ve 18px köşeyle ayır.",
+      "Do tüm etkileşimli öğelerde en az 44px yükseklik ve 3px `#60a5fa` odak halkası kullan.",
+      "Do başlıklarda -0.035em harf aralığını koru.",
+      "Do teklif, fiyat ve puan bilgisini yan yana karşılaştırılabilir hizada sun.",
+      "Do gerçek fotoğrafları 14–18px köşelerle ve `object-fit: cover` ile kullan."
+    ],
+    "donts": [
+      "Don't kalabalık ilan sitesi estetiğine kayma: yoğun listeler, bağıran rozetler, reklam alanı görünümlü bloklar kullanma.",
+      "Don't jenerik SaaS kalıplarını kullanma: mor ya da çok renkli gradyanlar, cam (glassmorphism) efektleri, amaçsız ikon-kart ızgaraları.",
+      "Don't ikinci bir vurgu rengi ekleme. Yeşil, kehribar ve kırmızıyı süs için kullanma.",
+      "Don't kartlara belirgin gölge verme. Güçlü gölge yalnızca hero arama çubuğuna aittir.",
+      "Don't Inter dışında bir yazı ailesi ekleme veya vurgu için italik kullanma. Vurgu mavi `em` ile yapılır."
+    ]
+  }
+}
